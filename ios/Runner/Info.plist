@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>CFBundleDevelopmentRegion</key>
+		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<key>CFBundleDisplayName</key>
+		<string>박물관사냥꾼</string>
+		<key>CFBundleExecutable</key>
+		<string>$(EXECUTABLE_NAME)</string>
+		<key>CFBundleIdentifier</key>
+		<string>com.example.museumhunter</string>
+		<key>CFBundleInfoDictionaryVersion</key>
+		<string>6.0</string>
+		<key>CFBundleName</key>
+		<string>museum_hunter</string>
+		<key>CFBundlePackageType</key>
+		<string>APPL</string>
+		<key>CFBundleShortVersionString</key>
+		<string>$(FLUTTER_BUILD_NAME)</string>
+		<key>CFBundleSignature</key>
+		<string>????</string>
+		<key>CFBundleVersion</key>
+		<string>$(FLUTTER_BUILD_NUMBER)</string>
+		<key>LSRequiresIPhoneOS</key>
+		<true/>
+		<key>UILaunchStoryboardName</key>
+		<string>LaunchScreen</string>
+		<key>UIMainStoryboardFile</key>
+		<string>Main</string>
+		<key>UISupportedInterfaceOrientations</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+		</array>
+		<key>UISupportedInterfaceOrientations~ipad</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationPortraitUpsideDown</string>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+		</array>
+		<key>CADisableMinimumFrameDurationOnPhone</key>
+		<true/>
+		<key>UIApplicationSupportsIndirectInputEvents</key>
+		<true/>
+		<!-- iOS 14+에서 상태바 모양 제어를 위해 필요 -->
+		<key>UIViewControllerBasedStatusBarAppearance</key>
+		<false/>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string>com.example.museumhunter</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.example.museumhunter</string>
+					<string>com.googleusercontent.apps.272698645410-eb8hevf0h0ermvgr1u46t2mt7ap8n63t</string>
+				</array>
+			</dict>
+			<!-- 카카오톡 설정 추가 -->
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLName</key>
+				<string>kakao</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>kakaod847f81e3b1457984e457d518c2d795c</string>
+				</array>
+			</dict>
+		</array>
+		<!-- Apple Sign-In 지원 -->
+		<key>NSAppleEventsUsageDescription</key>
+		<string>Apple 로그인 기능을 위해 Apple 이벤트 접근이 필요합니다.</string>
+		<!-- 백그라운드 모드 및 FCM 설정 -->
+		<key>UIBackgroundModes</key>
+		<array>
+			<string>fetch</string>
+			<string>remote-notification</string>
+			<string>background-fetch</string>
+		</array>
+		<!-- 위치 권한 관련 설명 추가 -->
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>주변 박물관을 찾기 위해 위치 정보 접근이 필요합니다.</string>
+		<key>NSLocationAlwaysUsageDescription</key>
+		<string>주변 박물관을 찾기 위해 위치 정보 접근이 필요합니다.</string>
+		<!-- 알림 권한 관련 설명 -->
+		<key>NSUserNotificationAlertStyle</key>
+		<string>alert</string>
+		<!-- 알림 권한 -->
+		<key>NSUserNotificationsUsageDescription</key>
+		<string>앱에서 중요한 알림을 받기 위해 알림 권한이 필요합니다.</string>
+		<!-- 카메라 권한 (바코드 스캔, 책 표지 촬영) -->
+		<key>NSCameraUsageDescription</key>
+		<string>ISBN 바코드 스캔 및 책 표지 촬영을 위해 카메라 접근 권한이 필요합니다.</string>
+		<!-- 사진 라이브러리 권한 -->
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>프로필 사진 등록을 위해 사진 라이브러리 접근 권한이 필요합니다.</string>
+		<key>NSPhotoLibraryAddUsageDescription</key>
+		<string>사진 저장을 위해 사진 라이브러리 접근 권한이 필요합니다.</string>
+		<!-- 위치 권한 (추가) -->
+		<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+		<string>주변 박물관을 찾기 위해 위치 정보 접근이 필요합니다.</string>
+		<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+		<dict>
+			<key>TemporaryLocationUsage</key>
+			<string>일시적으로 정확한 위치 정보가 필요합니다.</string>
+		</dict>
+		<!-- 푸시 알림 권한 -->
+		<key>UIUserNotificationSettings</key>
+		<dict>
+			<key>UIUserNotificationTypeAlert</key>
+			<true/>
+			<key>UIUserNotificationTypeBadge</key>
+			<true/>
+			<key>UIUserNotificationTypeSound</key>
+			<true/>
+		</dict>
+		<!-- 카카오 로그인 관련 설정 -->
+		<key>LSApplicationQueriesSchemes</key>
+		<array>
+			<string>kakaokompassauth</string>
+			<!-- KakaoLink -->
+			<string>kakaolink</string>
+			<string>kakaotalk</string>
+		</array>
+		<key>GoogleMapsAPIKey</key>
+		<string>AIzaSyBVGtLpwG6Ag5Tj1y1CE8K-p70YT24u_qs</string>
+		<key>NSAppTransportSecurity</key>
+		<dict>
+			<key>NSAllowsArbitraryLoads</key>
+			<true/>
+			<key>NSAllowsArbitraryLoadsInWebContent</key>
+			<true/>
+			<key>NSExceptionDomains</key>
+			<dict>
+				<key>isnow.space</key>
+				<dict>
+					<key>NSIncludesSubdomains</key>
+					<true/>
+					<key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+					<true/>
+					<key>NSTemporaryExceptionMinimumTLSVersion</key>
+					<string>TLSv1.2</string>
+				</dict>
+			</dict>
+		</dict>
+		<key>io.flutter.embedded_views_preview</key>
+		<true/>
+		<key>UIStatusBarHidden</key>
+		<false/>
+		<key>GADApplicationIdentifier</key>
+		<string>ca-app-pub-5137513608887921~2868749995</string>
+	</dict>
+</plist>

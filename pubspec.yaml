@@ -1,0 +1,242 @@
+name: museum_hunter
+description: "daebak giwon"
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+31
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-vers0ions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.7.0
+  firebase_analytics: ^11.3.3
+  firebase_messaging: ^15.1.3
+  firebase_crashlytics: ^4.1.3
+  firebase_remote_config: ^5.1.3
+  cloud_functions: ^5.1.4
+
+  # Google Services
+  google_sign_in: ^6.2.2
+  google_maps_flutter: ^2.13.1
+  google_maps_cluster_manager_2: ^3.2.0
+  google_fonts: ^6.1.0
+  google_mobile_ads: ^6.0.0
+
+  # State Management & Architecture
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.3.4
+  riverpod_generator: ^2.3.10
+  go_router: ^12.0.3
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # Networking & API
+  dio: ^5.8.0+1
+  retrofit: ^4.4.2
+  http: ^1.1.2
+  connectivity_plus: ^6.0.5
+
+  # UI Components & Widgets
+  cached_network_image: ^3.4.1
+  carousel_slider: ^5.0.0
+  flutter_svg: ^2.0.15
+  font_awesome_flutter: ^10.8.0
+  lottie: ^3.3.1
+  skeletonizer: ^2.0.0
+  infinite_scroll_pagination: ^5.1.0
+  photo_view: ^0.15.0
+  fl_chart: ^0.69.0
+  widget_to_marker: ^1.0.6
+  pull_to_refresh: ^2.0.0
+  material_segmented_control: ^5.0.0
+  table_calendar: ^3.1.3
+
+  # Content & Text Processing
+  markdown: ^7.3.0
+  markdown_widget: ^2.3.2+8
+  flutter_html: ^3.0.0-beta.2
+  html: ^0.15.5
+  metadata_fetch: ^0.4.1
+
+  # Storage & Persistence
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.5
+  sqlite3_flutter_libs: ^0.5.28
+
+  path: ^1.8.0
+  drift: ^2.23.1
+
+  # Device & Platform
+  permission_handler: ^11.4.0
+  geolocator: ^13.0.2
+  package_info_plus: ^8.1.2
+  flutter_local_notifications: ^18.0.1
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.1.3
+  camera: ^0.11.0
+  image_picker: ^1.1.2
+  image: ^4.2.0
+
+  # Utilities
+  logger: ^2.4.0
+  uuid: ^4.5.1
+  crypto: ^3.0.6
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.3
+  universal_html: ^2.2.4
+  flutter_dotenv: ^5.1.0
+
+  # Authentication & Social
+  kakao_flutter_sdk: ^1.7.0
+
+  # WebView
+  flutter_inappwebview: ^6.0.0
+  webview_flutter: ^4.2.4
+  webview_flutter_android: ^4.2.4
+
+  # AI & ML
+  flutter_gemini: ^3.0.0
+
+  # Avatar Generation
+  dice_bear: ^0.1.7
+
+  # Feedback
+  toastification: ^2.3.0
+  upgrader: ^10.3.0
+dependency_overrides:
+  source_gen: 2.0.0
+
+dev_dependencies:
+  drift_dev: 2.28.0
+
+  build_runner: ^2.4.9
+  custom_lint: ^0.7.3
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+  freezed: ^3.1.0
+  json_serializable: ^6.9.4
+  retrofit_generator: ^9.1.9
+  riverpod_lint: ^2.3.9
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.6
+  change_app_package_name: ^1.1.0
+  flutter_gen_runner: ^5.3.0 # flutter_gen 코드 생성기
+
+  # Testing dependencies
+  mocktail: ^1.0.4
+  integration_test:
+    sdk: flutter
+
+# The "flutter_lints" package below contains a set of recommended lints to
+# encourage good coding practices. The lint set provided by the package is
+# activated in the `analysis_options.yaml` file located at the root of your
+# package. See that file for information about deactivating specific lint
+# rules and activating additional ones.
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+# The following section is specific to Flutter packages.
+
+# Flutter launcher icons 설정
+flutter_launcher_icons:
+  android: true # Android용 아이콘 생성
+  ios: true # iOS용 아이콘 생성
+  remove_alpha_ios: true # iOS 앱스토어 제출용으로 알파 채널 제거
+  image_path: "assets/images/common/icons/app_icon.png"
+
+# Flutter native splash 설정
+flutter_native_splash:
+  color: "#ffffff" # 스플래시 배경색 - 라이트모드 흰색
+  color_dark: "#1a1a1a" # 다크모드 배경색 - grey900 상당
+  android: true # Android용 스플래시 생성
+  ios: true # iOS용 스플래시 생성
+  web: false # Web용 스플래시 생성 안함
+  android_12: # Android 12+ 대응
+    color: "#ffffff" # 라이트모드
+    color_dark: "#1a1a1a" # 다크모드
+
+flutter:
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  assets:
+    # Images - 모든 서브디렉토리 명시적 포함 (flutter_gen 스캔용)
+    - assets/images/
+    - assets/images/auth/
+    - assets/images/auth/providers/
+    - assets/images/children/
+    - assets/images/children/avatars/
+    - assets/images/children/avatars/female/
+    - assets/images/children/avatars/male/
+    - assets/images/children/interests/
+    - assets/images/common/
+    - assets/images/common/icons/
+    - assets/images/common/logo/
+    - assets/images/common/onboarding/
+    - assets/images/pics/
+    - assets/images/place_holders/
+    - assets/images/places/
+    - assets/images/places/mini/
+    - assets/images/places/types/
+    - assets/images/splash/
+    - assets/images/states/
+
+    # Icons - 모든 서브디렉토리 명시적 포함
+    - assets/icons/
+    - assets/icons/actions/
+    - assets/icons/features/
+
+    # Animations, Fonts, Config
+    - assets/animations/
+    - assets/fonts/
+    - assets/config/
+  fonts:
+    - family: Pretendard
+      fonts:
+        - asset: assets/fonts/Pretendard-Thin.ttf
+          weight: 100
+        - asset: assets/fonts/Pretendard-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/Pretendard-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Pretendard-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Pretendard-Bold.ttf
+          weight: 700
+
+# flutter_gen 설정
+flutter_gen:
+  output: lib/gen/ # 생성된 코드 저장 위치
+  line_length: 80 # 코드 라인 길이
+
+  integrations:
+    flutter_svg: true # SVG 지원
+    lottie: true # Lottie 애니메이션 지원

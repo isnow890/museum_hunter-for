@@ -1,0 +1,92 @@
+plugins {
+    id "com.android.application"
+    // START: FlutterFire Configuration
+    id 'com.google.gms.google-services'
+    id 'com.google.firebase.crashlytics'
+    // END: FlutterFire Configuration
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+// Keystore properties removed for public repository
+// To build release APK, create your own keystore and configure signing
+// def keystoreProperties = new Properties()
+// def keystorePropertiesFile = rootProject.file("key.properties")
+// if (keystorePropertiesFile.exists()) {
+//     keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+// }
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+android {
+    namespace = "com.example.museumhunter"
+    compileSdk = 36
+    ndkVersion = "27.0.12077973"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+        coreLibraryDesugaringEnabled = true
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_11.toString()
+    }
+
+    defaultConfig {
+        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
+        applicationId "com.isnow890.museumhunter"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdkVersion flutter.minSdkVersion  // Required by google_mobile_ads and mobile_scanner plugins
+
+        targetSdk = 36
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+        
+        // 카카오 네이티브 앱 키를 AndroidManifest.xml에서 사용할 수 있도록 설정
+        // Replace with your actual Kakao native app key in local.properties
+        manifestPlaceholders += [KAKAO_NATIVE_APP_KEY: localProperties.getProperty('api.key.kakao.nativeApp', 'your_kakao_native_app_key_here')]
+    }
+
+    // Release signing configuration removed for public repository
+    // Configure your own keystore for release builds
+    /*
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+                storeFile file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+            }
+        }
+    }
+    */
+
+    buildTypes {
+        release {
+            // if (keystorePropertiesFile.exists()) {
+            //     signingConfig signingConfigs.release
+            // }
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+}
+
+dependencies {
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:1.2.2'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}
+
+flutter {
+    source = "../.."
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Flutter SharedPreferences 파일은 복원에서 제외
+         (온보딩 첫 실행 플래그, 검색 내역 등 복원 방지) -->
+    <exclude domain="sharedpref" path="FlutterSharedPreferences.xml"/>
+
+    <!-- 필요 시 다른 보존 불필요 데이터도 제외 가능 예)
+    <exclude domain="database" path="app_cache.db"/>
+    -->
+</full-backup-content>
